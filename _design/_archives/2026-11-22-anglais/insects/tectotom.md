@@ -1,0 +1,65 @@
+# Tectotom
+_EARTH · Controller · The Deep · Autumn · Real species: mole cricket (*Gryllotalpa*) (team, 2026-11-21, review R6; was driver ant) · Model: DONE (2026-11)_
+<!-- model: done -->
+
+> **Verb:** breaks formations.
+> **Pitch:** the digger who opens the way under everyone's feet.
+
+## Story
+- **Personality (3 words):** blunt, restless, loyal.
+- **Who they are (≤80 words):** the Deep's digger. Tectotom does not go around a wall of enemies: it goes under it. Its shovel hands open a tunnel
+  in a breath, and the ground caves where it wants. Behind it the others dig in safely, and Tectotom is proud of that. It is loud, plainspoken and
+  hates standing still; at dusk it sings from its burrow, a low rough trill that carries far. Ask what it is looking for and it says "the next road", and means it.
+- **Motive:** open the road for the colony. **Fear:** stopping, and the silence when nobody answers its song.
+- **Relationships:**
+  - **Termitom:** its opposite. Termitom raises a wall, Tectotom digs under one. They bicker like old neighbours and rely on each other.
+  - **Geotom:** the anvil to its hammer. Tectotom pushes enemies into the line Geotom holds.
+  - **Arenatom:** the duelist waiting at the end of its tunnels. Tectotom shoves the enemy into Arenatom's reach.
+
+## Hidden truth (secret: never shown to players directly)
+Tectotom's kin dug the long tunnels beneath the Desert, to escape the heat. After the Bargain, the Guests followed those
+same tunnels and found them warm, stable and empty. Every Deep Nest the Guests will hide in after the Turning stands on a
+road Tectotom opened. It has never been told. And every evening it still sings into its burrow, shaped like a horn to carry the song,
+for a spring that never comes back.
+
+**If the Year turns:** a digger that knows when to rest. It stops at dusk, and its song is answered at last.
+
+## Model (approved: nadir/tripo_export/tectotom/)
+Described from the four views and the pose in `nadir/tripo_export/tectotom/` (2026-11-08).
+
+| Field | On the model |
+|---|---|
+| Silhouette | Hunched, heavy and low: broad plated shoulders, short bent legs, the head pushed forward between the shoulders, a big striped abdomen behind. Reads as a solid dome with two shovels |
+| Species markers | **Mole cricket**, not an ant: huge shovel forelegs (wide flat plates with a hexagon mark, dark digging claws); very long striped antennae swept back; layered overlapping back plates; a rounded, banded abdomen |
+| Emblematic organ or object | The shovel forelegs (organ, no separate tool) |
+| Palette | Dark red-brown body, tan and clay plates, amber stripes on the abdomen and antennae, glowing orange eyes: close to the brief (dark clay / rust / amber stripe) |
+| Personality gesture | Pose: crouched forward on its shovels, ready to charge |
+| Against the brief | **Different species.** The brief asked for a driver ant (narrow waist, elbowed antennae, flat soldier head plate, forward wedge). The views show a mole cricket: no ant waist, long straight antennae, digging forelegs. Kept: no mandibles, no separate tool, earth palette, heavy build |
+
+**Decided (Hamza, 2026-11-21, review R6):** the species is the mole cricket of the views; the story above is rewritten for it (no more marching columns).
+
+## Skills (V8)
+From the game data (`balance/insectors_v1.json`, **final kits of 2026-11-21**): four skills, no mana cost, no passive. Skills 0 and 1 from level 1; skill 2 at level 10 (recharge 1); skill 3 at level 20 (recharge 2, 3 for hard control). **No evolution** since 2026-11-21: the insectom levels up without changing form, and skill 3 comes with the level. Damage at level 1; the "+" tiers (levels 10, 20, 30) raise it. A skill-0 name marked *(name proposed)* is still "Attaque de base" in the data.
+
+| # | Skill (EN / FR) | Unlock · recharge | In the story | Mechanic (data) |
+|---|---|---|---|---|
+| 0 | Shovel Jab / Coup de pelle *(name proposed)* | Lv 1 | A quick jab of the shovel hand | 13 dmg, melee, marks the cells hit |
+| 1 | Shove / Poussée | Lv 1 | Whatever stands in its way is moved | 10 dmg, melee, Push 1, marks the cells hit |
+| 2 | Fracture / Fracture | Lv 10 · recharge 1 | Hits where the line is thinnest | 20 dmg, line of 2, range 1, then 13 on the next cells, Push 1, Fragile 1, marks the cells hit |
+| 3 | Fault Line / Ligne de faille | Lv 20 · recharge 2 | It digs under the enemy's line, and the ground gives way | 17 dmg, cross area, range 1–3, Push outward, Fragile 1, marks the cells hit |
+
+<!-- internal -->
+## Design notes (internal, not exported)
+- **Biology facts used (with source):**
+  - Mole crickets (*Gryllotalpa*) dig with broad shovel forelegs and live mostly underground; males sing from burrows, and some species shape the burrow like a horn that amplifies the song (Wikipedia *Mole cricket*).
+  - Colonies move between temporary underground bivouacs lasting days to ~3 months (same source).
+  - Several species raid termite mounds (same source): a natural Tectotom/Termitom rivalry.
+  - Workers and soldiers are blind; they communicate by pheromones (same source). Art keeps eyes (stylisation); Tome text can say "follows the scent, not the light".
+  - Queens never grow wings (same source).
+  - Soldiers carry large scissor-like mandibles: **removed from the art** per DA; replaced by flat head plate and forearm chitin.
+- **Synergy hints (Phase 3):** Fragile + Poussée sets up big collisions; pairs with Geotom's line and Arenatom's counters.
+- **Fragment ideas (Phase 5):**
+  - Tome entry (L2): "Has never stopped for anything. Has never been told where the road leads."
+  - Card flavor (L1): "Forward is a direction. It's the only one." (43 chars)
+- **Model (2026-11-08):** the views are now in `nadir/tripo_export/tectotom/` and show a mole cricket; the sheet's model section follows them. Old note (2026-11-07): the team integrated a new model in the game (commit 4f302652): a hunched humanoid **mole cricket** with shovel paws, not an ant. Its views are in `production/assets_src/019_controller_earth/concept/`, not in `nadir/tripo_export/tectotom/` (empty), so the model stays TO GUIDE here. If it is approved as is, the species and the story of this sheet must follow (a digger that went under the ground: it fits the Deep).
+- **Open questions:** should Tectotom learn the tunnel truth in the Desert, and stop marching? Strong story beat, to confirm in Phase 5. The SA1 and the passive are both named "Poussée" in the data (same name, two roles): rename the passive?

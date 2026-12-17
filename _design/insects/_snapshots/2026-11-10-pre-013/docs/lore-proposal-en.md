@@ -1,0 +1,339 @@
+# Insector — Lore Proposal
+
+_The world, its hidden story and how it fits the game. Proposal for team discussion. v0.2.2 (2026-11-07)_
+
+> **What changed since v0.1**
+>
+> • **The player is the Scribe** who carries the Tome (§6).
+>
+> • **The towers are the Spires of the Song**, and the stopped Year is why a tower can be climbed again and again (§8).
+>
+> • **Run rules read as lore** (§6): no unit is ever lost, because the Tome protects every inked name; capture in act 2 only; a duplicate gives an awakening shard, a drop of Royal Jelly; a reserve of 1.
+>
+> • **WIND replaces FLYING** with the V6 matrix, and every advantage has a "why" (§2).
+>
+> • **Roster V6, 25 insects** (Vespatom added 2026-11): factions, species and the hidden threads that tie the sheets together (§7).
+>
+> • **Guests:** no mouth, following the art direction; their unsettling detail is false eyespots (§4).
+>
+> • **Glossary EN + FR** (§13).
+
+---
+
+## 1. The canon in one page
+
+The world of Insector used to **turn**. Every year had a spring thaw, a high summer, a falling autumn and a deep winter.
+Young queens flew out each spring to found new colonies. Old ones died in the cold. Colonies settled their quarrels
+in ritual **Tournaments** instead of wars, and wrote the names of everyone who joined them into **the Tome**.
+
+Then the **Guest** came. A Guest is a soft, sweet-smelling larva that colonies adopt because it smells exactly like their own
+young. It is fed, sheltered and loved, and in secret it eats the brood. A Guest has one weakness: **it dies in the cold**. Winter
+forces it into a pupa, and a pupa can be found.
+
+So the first Guest made a bargain with the **Chorus**, the cicada choir whose song had always ushered the summer in and out.
+Adult cicadas live a single summer and die when it ends. The Guest offered them a summer that would never end. The Chorus sang,
+and the year **stopped**.
+
+That was centuries ago. It is still summer. Flowers never wilt. No one dies of cold. But without winter **nothing completes**:
+- larvae are hurried into adulthood by the Guests' honeyed gifts, the rushed molts behind today's evolutions;
+- old queens never yield, so no new colonies are founded;
+- crowding breeds swarms;
+- the heat has to be fed somewhere: the **Furnace** in the Fire lands;
+- winter was driven into a prison of ice;
+- the land below the summer dried into desert.
+
+The Guests multiplied. Today they run the shops, tend the campfires and hand out gifts. Everyone loves them.
+
+The player is the **Scribe**, the one who carries the colony's Tome. The colony is built around a **late-born Queen**, the first
+young queen to hatch in living memory, from an egg laid before the Long Summer and frozen at the edge of winter. Protecting her
+is protecting the idea of renewal.
+
+The PvE campaign climbs the four **Spires of the Song**, uncovers the bargain, and ends at the Furnace, where the exhausted Chorus
+is finally allowed to **stop singing**. The year turns again. The Guests flee into the deep, warm nests underground, and their
+brood survives. The world doesn't end. It starts moving again, and the turning year, the hunt for the Guests and the Tournaments
+are what players keep playing (§11).
+
+---
+
+## 2. Origin and how the world works
+
+- **The Year** is the world's heartbeat. Each season is a living force, not just weather. When the Year turns, things finish:
+  eggs hatch, larvae molt, the old die, queens fly.
+- **Elements are the Year's voices.** Each insect belongs to a season through its element :
+
+| Season | Elements | Meaning |
+|---|---|---|
+| Spring (thaw, beginnings) | WATER, PLANT | Meltwater, sprouting, healing |
+| Summer (heat, storms) | FIRE, LIGHTNING | Heat, growth, storms, crowding |
+| Autumn (descent, departure) | EARTH, WIND | Burrowing in, migrations on the autumn wind |
+| Winter (rest, ending) | ICE | Stillness, endings, the pupa's sleep |
+
+- **WIND replaces FLYING** (V6, Hamza's matrix with the 2-swap). It is the autumn wind that carries migrations: the dragonflies,
+  the moths, the young queens. Under the Long Summer it has not blown for centuries, which is why the WIND insects are restless.
+- **The element advantages, read as nature** (V6 `combat_config.json`, ×1.5, no resistances). Every element beats two and is beaten by two:
+
+| Attacker | Beats | Why (in the world) |
+|---|---|---|
+| FIRE | ICE, PLANT | Fire melts frost and burns the green |
+| WATER | FIRE, EARTH | Water quenches fire and floods the burrows |
+| EARTH | LIGHTNING, ICE | Earth grounds the strike; the warm soil keeps frost out of the burrows |
+| LIGHTNING | WATER, WIND | Storms charge the water and strike down what flies in them |
+| ICE | WIND, PLANT | Cold grounds flyers (real biology: insects can't fly when cold) and frost kills leaves |
+| WIND | FIRE, WATER | Wind scatters embers and dries the puddles |
+| PLANT | EARTH, LIGHTNING | Roots split the earth; the living stem takes the strike down to the ground |
+
+- **Under the Long Summer**, summer insects (FIRE, LIGHTNING) thrive and multiply. Spring and autumn insects are restless and
+  out of step, and winter insects (ICE) are exiles. Nobody remembers why the cold ones seem sad.
+- **Spring and autumn have no tower** today: the Long Summer swallowed the transitions. They come back only when the Year turns (§11).
+
+---
+
+## 3. Timeline
+
+| Era | What happened |
+|---|---|
+| **The Turning Years** | Seasons turn. Colonies are founded every spring. Border quarrels are settled by Tournaments in the sand rings. The Tome is kept by the honeypot-ant scribes of the great valley city, whose nurseries were designed by termite architects. |
+| **The First Guest** | The valley city adopts a sweet-smelling larva, drawn by the perfect nurseries. In three summers the nurseries are empty. The city is found spotless and silent. A family of pill beetles survived by curling up like seeds. The Tournament grounds fall quiet. |
+| **The Bargain** | The Guest, fat and fearing winter, goes to the Chorus. "Sing, and you never have to die." The Chorus sings the Last Autumn away. Winter is driven north and sealed in ice. The autumn wind stops. |
+| **The Long Summer** (centuries) | The heat must be fed: the Fire lands become the Furnace, stoked by fire insects who believe they keep the world warm and safe. The first Furnace colony is the fire ants', fed a honey that makes soldiers in a season. The valley dries into Desert. Queens age and never yield. Swarms grow. Guests spread from colony to colony, bringing gifts, shops and campfires, and they follow the Deep's cool tunnels. Gift-fed larvae molt too early: strong and short-lived. Tournaments slowly turn into real wars (the Guests profit from loss and need), and the Stokers take the golden stag beetle line from the Deep to the Furnace. Foreign ladybirds are brought in to guard the Guests' honey-orchards. |
+| **Two winters ago** | In Winter's Hold, a colony seals its own nest in ice to starve a Guest. The Guest starves, and so does the colony. The Warden still stands at the door. |
+| **Now** | The Prairie hive is the latest host. The Chorus's song is slowing. A late-born Queen hatches. The Scribe opens the Tome. The campaign begins. |
+| **After** | The Chorus stops. The Year turns. The seasons return, the Guests go underground, Tournaments are restored, and the Queen makes her first flight. |
+
+---
+
+## 4. The Guests
+
+- **Biology** (based on the Large Blue butterfly larva and cuckoo bumblebees): a plump, fuzzy larva that smells of honey and of
+  "home". Colonies adopt it because its scent says *I am one of your young*. It eats the brood, slowly, so the colony survives as a pantry.
+- **Look (art direction v0.3):** no mouth and no smile, like every insect in the game. Its unsettling detail is in the eyes:
+  **false eyespots** that imitate a larva's eyes. It is smooth, round and honey-coloured; no playable caterpillar may look like that (Givrotom is hairy and spiny).
+- **Weakness:** cold. In winter a Guest must pupate, sealed and helpless, and a pupa can be found and removed. That is why they stopped winter.
+  **A Guest that never pupates never changes**: an eternal child, eating forever. They are the opposite of metamorphosis.
+- **Methods (all already in the game):**
+  - **Gifts:** relics, consumables and potions.
+  - **Shops:** the merchant.
+  - **Campfires:** the "warmth" between floors.
+  - **Rushed molts:** the honey makes young insects grow fast, and strong adults forage more food for the nursery the Guest feeds on.
+  - **Recipes:** Guests give their honey away inside other creatures' gifts (Herbatom's elixir, the Furnace's honey, the fever that keeps Cindertom awake).
+- **What they want:** a world where nothing ever finishes, and so nothing ever starts without them.
+- **Plural, not one villain:** many Guests, one lineage. Some may even be sincerely fond of their hosts, the way a farmer is fond of a herd.
+  One named elder Guest, *the Hostess*, made the original bargain and is found at the Furnace.
+- **After the story:** the Guests can't live in the open cold. They retreat into deep warm nests underground and keep hosting there (the endgame, §11).
+- **In the bright surface layer:** the merchant is a Guest, cheerful and generous. Nothing it says is a lie. The relics really do help.
+
+---
+
+## 5. The Chorus
+
+- **Who they are:** periodical cicadas. They sleep underground for 17 years and wake for one summer of song. Their song once turned the summer
+  in and out. As adults they live only weeks.
+- **Why they agreed:** to live. That's sympathetic, not evil: who wouldn't take an endless summer if summer were your whole life?
+- **The cost:**
+  - They must sing **every evening, forever**. A singer doesn't die while it sings. The choir is hoarse, thin and failing. On the bright surface,
+    players hear the cicadas every evening and think it's pretty.
+  - Some singers fell silent and simply stopped. Others were replaced by young ones dug up early.
+  - The song is slowing. On the pond, the damselflies (Sillatom) still dance to its tempo, and their steps have slowed with it.
+- **Frimatom** (the frost cicada) is the **runaway singer**: the one who stopped, fled north, and has been freezing and thawing at the edge of winter
+  ever since. It is the key witness of the truth. Frimatom's capture is a story beat.
+- **Resolution:** the Chorus is not defeated. It is **released**: allowed to finish its song and its summer, and to die as cicadas should.
+  This is the emotional climax, and it's bittersweet, not triumphant.
+
+---
+
+## 6. The Tome and the Scribe
+
+- **What it is:** the bestiary. It is the colony's memory, started by the honeypot-ant scribes of the old valley city. Every insect that
+  joins a colony is written into it and receives a name ending in **‑tom** ("of the Tome"): Geotom, Pyrotom…
+- **‑tomex** is a name taken from the **exuvia**, the shed skin left after a molt . An evolved insect is "the one who left their skin
+  in the Tome". Old Tomes kept the exuviae pressed between pages.
+- **The Scribe (the player).** The player is the one who carries the Tome and writes the names in. The Scribe is never shown or named,
+  which is Souls-style silence: we see only the Tome, the ink and the hand that turns the pages. The scribes' craft started in the valley city;
+  the player is the first Scribe in centuries to carry a Tome up the Spires.
+  *Choice to confirm:* The cards are pages of the Tome: tactics written down by earlier scribes, which the Scribe opens during a fight.
+  A deck is the set of pages open at hand; a new card is a page found or copied.
+
+### Run rules, read as lore
+| Game rule | In the world |
+|---|---|
+| **No unit is ever lost.** A KO ends the fight for that insect, not its life. | The Tome protects every inked name. An insect whose name is written cannot be taken from the colony; it wakes at the hearth. |
+| **A new capture is only kept if the act is won.** | The ink isn't dry yet. Until the act ends, the name can still fade from the page. |
+| **Capture: in act 2 only, on 1 to 3 capture nodes; each offers 3 species of the tower, the player takes one or passes.** | Capture is trust. An insect watches the colony through act 1 and chooses to follow once it has proven itself: by act 2, a few step forward. |
+| **Duplicates give an awakening shard** (+1 level for that species, kept if the act is won). A species already in the group becomes a shard; one already in the collection is played in the run, and at the end of the act the player keeps one or turns it into a shard. | A name is written only once in the Tome. When a second insect of the same kind chooses the colony, its trust feeds the one already written: the shard is a drop of Royal Jelly, the colony's own food, made by its nurses, never a gift. It is the honest opposite of Guest honey: it grows an insect into what it was meant to be, never past what the season allows (the level cap). |
+| **The reserve holds 1** (PvE and PvP). | The Tournament rule of the *Second*: each colony keeps one champion at the edge of the ring, ready to step in. |
+
+- **Evolution before and after the story:**
+  - **Under the Long Summer:** molts are hurried by Guest honey. The insect is powerful, but its Tome entry hints at a cost (sleepless,
+    always hungry, short-lived). Early entries read as cheerful, and the cost only shows on second reading.
+  - **After the Year turns:** molts happen in their proper season. Same mechanic, healed meaning. New entries written after
+    the resolution have a different, calmer voice.
+- **The Desert scribes' Tome** survives in fragments. Its last pages, written as the valley city emptied, are some of the strongest deep-lore pieces.
+
+---
+
+## 7. Colonies and factions
+
+The four factions below come from where each insect stands toward the Long Summer. They are lore groupings and seeds for synergy families.
+Synergies may cut across them on purpose, so that teams can mix factions.
+
+| Faction | Stance | Members (V6 roster, 25) | Mechanical flavour |
+|---|---|---|---|
+| **The Stokers** (FR *les Attiseurs*) | Keep the Furnace burning; believe they protect the world. Loyal to the Guests without knowing it. | Pyrotom (fire ant), Jabatom (harlequin ladybird), Cindertom (seven-spot ladybird), Bombardotom (bombardier beetle), Fulgitom (solitary locust), Capacitom (oriental hornet), Indratom (golden stag beetle) | Burn, marks, burst, chain damage, mana |
+| **The Deep** (FR *les Profonds*) | Diggers who went underground to escape the heat; they remember autumn. | Geotom (pill beetle), Tectotom (driver ant), Arenatom (antlion larva), Termitom (mound termite), Lignotom (stag beetle) | Walls, push, Guard, counters |
+| **The Wetlands** (FR *les Marais*) | Keepers of springs and ponds, the last places that still renew themselves. | Bullatom (honeypot ant, replete), Pelagotom (great diving beetle), Sillatom (azure damselfly), Lustratom (mayfly), Herbatom (weevil), Spinotom (spiny leaf insect), Phyllatom (ghost mantis) | Heal, cleanse, poison, clones, sustain |
+| **The Frost Remnant** (FR *les Derniers du Givre*) | Winter's exiles and the out-of-season; distrusted as gloomy. | Frimatom (periodical cicada), Cryotom (webspinner), Givrotom (Arctic woolly bear), Aerotom (hawker dragonfly), Noctutom (Bogong moth), Vespatom (paper wasp, *choice to confirm*) | Slow, mana tax, cocoons, interrupt, facing, shields |
+
+- **Story arc for the Stokers:** they're not villains. Their reveal (they feed the Guests' summer) is one of the saddest beats. After the story,
+  they become the hearth-keepers of the turning Year.
+- **Bullatom** as a honeypot ant links the Wetlands to the old valley-city scribes, the Tome and the original Tournaments. Her line's rule is "Never honey".
+- **Cindertom** is back in the data (2026-11) as the ladybird fire mage; the working name Coccimage is retired.
+- **Vespatom** (2026-11, new): a paper wasp worker who guards her sisters, the future queens, huddled in their winter shelter and waiting for a cold that never comes. *Faction and species to confirm.*
+
+### Hidden threads between the sheets
+Each sheet's hidden truth is one piece. Read together, they point at the same few places:
+
+| Thread | Pieces |
+|---|---|
+| **The valley city** (Desert) | Bullatom descends from its scribes. Termitom's line designed the nurseries that drew the first Guest. Geotom's family survived by curling up. Arenatom guards the old Tournament rings. Tectotom's tunnels, dug to flee the heat, are the roads the Guests will use to reach the Deep Nests. |
+| **The Furnace** (Fire) | Pyrotom's colony took the first gift. Bombardotom's salvage stocks the Guests' shops. Cindertom burns on a honey-fed fever. Jabatom's line was brought in by the Guests and replaced the native ladybirds. Indratom's line was taken from the Deep (Lignotom's kin) and turned gold by the Furnace's honey. Capacitom's sisters left to serve the Storm Lord. |
+| **The Chorus** | Frimatom stopped singing. Sillatom keeps the song's tempo, and its reflection will stop first. |
+| **Winter's Hold** (Ice) | Cryotom's colony wove the frozen nest. Givrotom slept through its end. The Warden still stands at the door. |
+| **Out of season** | Spinotom has never been brown. Phyllatom carries an unlaid egg case. Aerotom and Noctutom wait for an autumn wind. Vespatom, a worker who should have died with the autumn, guards the young queens waiting for a winter. Lustratom rose alone. The pond's deep cold layer is the last real cold in the Prairie (Pelagotom). |
+| **Honey at home** | Herbatom's fury elixir holds a drop of Guest honey, inside the Wetlands, beside Bullatom's "Never honey". Kept on purpose: no faction is entirely clean, and nobody is to blame (Herbatom never tasted its brew; Bullatom only looks at her own water). Bullatom's clear water would show the sweetness at once: a ready reveal scene. |
+
+---
+
+## 8. The Spires of the Song (the four towers)
+
+**Why towers, and why they can be climbed again:**
+- The four towers are the **Spires of the Song**: the old season markers, where the Chorus once sang each season in and out as the Year turned.
+  The song still carries from them every evening, which is how one choir holds the whole land in summer .
+- Inside a Spire, the Long Summer's day repeats with the song. **Nothing completes**: whatever the colony defeats is back by the next evening,
+  and every climb starts on the same summer day. That is why a tower can be replayed, and why its bosses return.
+- Only the Tome remembers. Names written, levels gained and pages learned stay with the colony: the Scribe is the one thing that carries over from climb to climb.
+- After the Turning, the Spires stop repeating and turn with the seasons: they become the seasonal dungeons (§11).
+
+| Spire | What it holds | Its tragedy | Boss / BAM concepts |
+|---|---|---|---|
+| **Prairie** (in game: "Tour de la Prairie", the only playable tower in V6) | The bright surface: eternal summer meadow, the current host hive | The hive is being eaten from inside; its queen is an impostor | Cuckoo Queen, Storm Lord (below) |
+| **Desert** | The old valley city, the first host | Spotless, silent, perfectly ordered: emptied long ago. The original Tournament grounds and the scribes' Tome | The Last Scribe (a honeypot ant guarding the Tome's final pages); the antlion-pit BAM |
+| **Ice** | Winter's prison | Winter is alive and waiting; a colony that froze its own nest to starve a Guest | The Warden of Winter (a woolly bear frozen 100 times); Frimatom's refuge |
+| **Fire** | The Furnace that feeds the summer | The Stokers' devotion fuels the thing that harms everyone | The Hostess (elder Guest), and the Chorus itself as a non-hostile final "fight" or ritual |
+
+**Story order:** Prairie (suspicion) → Desert (evidence: what Guests do) → Ice (the truth about winter and the Chorus, via Frimatom) → Fire (climax).
+
+### Prairie bosses (revisited)
+- **Act 1 — The Cuckoo Queen** (replaces "Reine bourdon"): a cuckoo bumblebee who killed the real queen and wears her scent. The Guests placed
+  her so that the hive would never found a new colony. She's a tragic figure too: a parasite who has started to believe she is the mother.
+  Guard bumblebees die for her without knowing. The **true queen vs. impostor queen** contrast with the player's Queen is deliberate.
+- **Act 2 — The Storm Lord** (kept): a locust swarm-lord, born of a meadow that never thins out. No winter means no death, crowding, and finally the
+  gregarious phase. It's not evil: it's what the Long Summer turns an ordinary grasshopper into. LIGHTNING is the summer storm's voice.
+  Fulgitom is the last solitary of its kin; the Storm Lord is what it refuses to become.
+- **Prairie BAMs and regulars (existing monsters, reread):**
+  - *Guard Bumblebee:* loyal to the wrong queen.
+  - *Nurse Bee:* counts the larvae, and the numbers don't match.
+  - *Ember Scarab / Colossal Scarab:* Stokers hauling heat south.
+  - *Lightning Hornet / Lightning Wasp:* the Storm Lord's outriders (Capacitom's sisters among them).
+  - *Grass Mantis:* ambushers grown fat in the endless season.
+  - *Marsh Dragonfly:* its nymph spent years in the pond's deep cold layer, the only place in the Prairie that still remembers ice.
+
+---
+
+## 9. Colony Tournaments (PvP)
+
+- **Origin:** the honeypot-ant scribes' custom (real biology: honeypot ant colonies hold ritual "tournaments" at their borders instead of fighting,
+  and stag beetles wrestle to throw rivals off a branch). Two colonies each risk their **Queen**, field champions, and settle a dispute without a war.
+- **Rules as lore:**
+  - A **KO is not death**: the champion yields.
+  - A **Ring Out** is the classic stag-beetle win: thrown off the field.
+  - **Losing the Queen** (KO or Ring Out) ends the match. The Queen isn't killed; she is "taken", and the colony yields.
+  - **The Second:** each colony keeps one champion at the edge of the ring (reserve 1).
+- **During the Long Summer:** Tournaments decayed into real wars, which the Guests encourage (wars mean loss and need, and need means gifts).
+  Lignotom still teaches the young the rules, because the ring was the last thing the Guests could not buy.
+- **After the story:** Tournaments are restored, and PvP is the healthy, ongoing heart of colony life. They fit both before and after the reveal.
+
+---
+
+## 10. The Queen
+
+- **The Queen** : the title of the one a colony gathers around. In-game, any insect can hold it (a title, not biology).
+  The player's first Queen is a **late-born**, hatched from an egg frozen at winter's edge before the Long Summer.
+- **Why the Queen matters:** she is renewal. Founding queens normally fly out and start alone, and in the Long Summer none have.
+  The campaign is, underneath, a **nuptial flight that took centuries to happen**.
+- **The campfire choice** (heal, or pick a new Queen) becomes a meaningful ritual.
+- The Scribe writes; the Queen is written. The player is never the Queen (§6).
+
+---
+
+## 11. Resolution and endgame — resolve locally, cycle globally
+
+- **Climax (Fire):** the player reaches the Furnace and the Hostess. The real choice is not to fight the Chorus but to **let it stop**.
+  The last song ends, the cicadas die as cicadas should, and the first autumn in centuries falls.
+- **After the climax:**
+  - The year turns again, and spring and autumn return. The autumn wind blows: Aerotom and Noctutom can finally leave.
+  - **The Queen makes her first flight:** a natural hook for **founding your own colony** (a hub or base) .
+  - **The Guests retreat underground** into warm Deep Nests and keep their brood. They can't be wiped out, because they're a species.
+- **Endgame loops (all lore-justified):**
+  1. **Seasonal dungeons:** the four Spires turn with the seasons (Spring Thaw, High Summer, Autumn Fall, Deep Winter). Each favours different elements,
+     so the strongest teams change over time. That suits rotating, timed content.
+  2. **The Deep Nests:** hunting the Guests' brood in warm nests underground, along Tectotom's old tunnels. This is the hardest content, with Guests escalating.
+  3. **Colony Tournaments:** PvP with captured insects, restored to their true meaning.
+  4. **Completing the Tome:** capture, evolution in the proper season, entries in the post-story voice.
+- **Nothing becomes illegitimate:** leveling (seasonal molts, Royal Jelly), capture (joining), PvP (Tournaments), shops (taken over by freed insects
+  ) and campfires (reclaimed as colony hearths) all continue with a healed meaning.
+
+---
+
+## 12. Revelation map — what players learn, and where
+
+| Layer | What the player believes | Carried by |
+|---|---|---|
+| **1. Surface** | A happy summer world, kind Guests, a heroic climb | Main menu, Prairie art, merchant lines, early card flavour, first Tome entries |
+| **2. Unease** | Small things are off: the cicadas sound tired, the Nurse Bee's numbers don't match, no one remembers autumn | Card flavour, Prairie events, BAM Tome entries, relic second lines |
+| **3. Suspicion** | Guests and their honey are linked to the empty valley city | Desert: scribes' pages, the empty city's events, the Last Scribe boss |
+| **4. Reveal** | The Bargain: the Guests stopped winter, and the Chorus pays | Ice: Frimatom's testimony, the Warden of Winter, frozen-nest events |
+| **5. Deep lore** | The Hostess's own reasons; the Stokers' tragedy; who the late-born Queen really is | Fire boss, rare relics, full-set Tome entries, post-story fragments |
+
+**Fragment rules**:
+- One fragment per object, readable in 5 seconds.
+- Unlock by **discovery, not by winning**.
+- Every fragment implies exactly one canon fact. No fragment states the canon outright.
+- Some sources (the Guests) are unreliable on purpose.
+- Length: card flavour ≤90 characters, relic ≤140 characters, Tome entry 2–3 lines, event ≤3 short paragraphs.
+
+**Samples by layer**
+- *L1, merchant:* "Take it, take it! A gift's no gift if you pay for it."
+- *L2, card:* "The evening song again. Slower tonight."
+- *L3, Desert event:* "The nursery shelves are dusted. Every cradle is empty. Every cradle is clean."
+- *L4, Frimatom's Tome entry:* "Sang for nine hundred evenings. Then, one evening, didn't."
+- *L5, relic "Hostess's Ribbon":* "She cried at every winter she ever saw. She made sure there were no more."
+
+---
+
+## 13. Glossary (EN / FR)
+
+| Term (EN) | FR | Meaning |
+|---|---|---|
+| **The Year / the Turning** | l'Année / le Tournant | The cycle of the seasons; "the Turning" is the Year moving again |
+| **The Long Summer** | le Long Été | The centuries-long stopped summer |
+| **The Guest(s)** | l'Invité, les Invités | The parasite larvae; adopted, loving, devouring |
+| **The Hostess** | l'Hôtesse | The elder Guest who made the Bargain |
+| **The Bargain** | le Pacte | The Guest's deal with the Chorus |
+| **The Chorus** | le Chœur | The cicada choir that sings the summer in place |
+| **The Tome** | le Tome | The bestiary and the colony's memory |
+| **The Scribe** | le Scribe | The player: the one who carries the Tome and writes the names |
+| **‑tom / ‑tomex** | ‑tom / ‑tomex | Name given on joining the Tome / name after a molt (from *exuvia*) |
+| **The ink isn't dry** | l'encre n'est pas sèche | A new capture, not kept until the act is won |
+| **Royal Jelly** | Gelée royale | The colony's own food; in the world, the awakening shard a duplicate gives |
+| **The Second** | le Second | The one champion kept in reserve |
+| **The Queen** | la Reine | The heart of a colony (in-game: the protected unit, formerly "King") |
+| **Late-born** | Née-tard | An insect hatched despite the Long Summer |
+| **Colony Tournament** | Tournoi de colonies | Ritual non-lethal contest between colonies (PvP) |
+| **The Stokers / the Deep / the Wetlands / the Frost Remnant** | les Attiseurs / les Profonds / les Marais / les Derniers du Givre | The four factions |
+| **The Spires of the Song** | les Flèches du Chant | The four towers |
+| **The Furnace** | la Fournaise | The Fire region; where the summer's heat is fed |
+| **Winter's Hold** | la Geôle de l'Hiver | The Ice region; where winter is imprisoned |
+| **The Empty City** | la Cité Vide | The Desert region; the first host |
+| **The Cuckoo Queen** | la Reine Coucou | Prairie act 1 boss (replaces "Reine bourdon") |
+| **The Storm Lord** | le Seigneur de l'Orage | Prairie act 2 boss |
+| **Deep Nests** | les Nids Profonds | Endgame: where the Guests' brood hides after the Turning |

@@ -1,0 +1,72 @@
+# Aerotom → Aerotomex
+
+_VENT · Assassin · Les Derniers du Givre · Automne · Espèce réelle : aeschne, libellule chasseuse (*Aeshna*) · Modèle : FAIT (2026-11)_
+<!-- model: done -->
+
+> **Verbe :** intercepte depuis les airs.
+> **Pitch :** le chasseur qui ne rate jamais, porté par le vent d'automne.
+
+## Histoire
+- **Personnalité (3 mots) :** vif, agité, franc.
+- **Qui est-ce :** un chasseur mince, vert sauge, qui ne semble jamais se poser. Aerotom est le plus rapide du ciel et le sait, mais il ne se vante pas : il ne rate jamais,
+  et le dit. Il tourne au-dessus des prés et des mares sur un circuit qu'aucun autre insecte n'a jamais égalé. On dit les Derniers du Givre sombres, et lui
+  plus que les autres, parce qu'il fixe l'horizon comme s'il attendait qu'on l'appelle.
+- **Désir :** suivre le vent là où il va. **Peur :** un ciel sans vent.
+- **Relations :**
+  - **Noctutom :** un autre migrateur. Tous deux suivent les mêmes routes et n'ont jamais parlé de leur destination.
+  - **La Libellule des Marais** (BAM de la Prairie) : une cousine plus âgée, dont la nymphe a vécu des années sous l'eau. Aerotom évite sa mare.
+  - **Sillatom :** un cousin des Marais (demoiselle azurée, duelliste des reflets) : demoiselle et libellule, le même sang vif.
+  - **Fulgitom :** l'autre frappeur solitaire. Ils se respectent et ne chassent pas ensemble.
+
+## Vérité cachée (secret : jamais montrée directement aux joueurs)
+Les vraies libellules migrent sur le vent d'automne. Le Long Été n'a pas de vent d'automne, alors les semblables d'Aerotom tournent depuis des siècles dans les mêmes prés,
+chassant bien, sans aller nulle part. Aerotom ne sait pas qu'il attend l'automne. Il sait seulement que chaque matin il se tourne vers le sud, et que chaque matin le ciel est immobile.
+
+## Évolution : Aerotomex (niveau 20)
+- **Ce que cela signifie dans l'histoire :**
+  - *Sous le Long Été :* une mue précipitée lui donne un corps de chasseur sans saison pour se reposer. Il ne peut plus se poser ; il vole jusqu'à tomber.
+  - *Après le Tournant :* le vent d'automne revient, et Aerotomex suit enfin la migration, vers là où il allait depuis toujours.
+- **Changement visuel :**
+  - Majeur : les ailes s'allongent et portent des nervures peintes plus marquées ; le thorax s'affine en une posture de vol plus élancée et plus droite.
+  - Secondaires : la lance a un manche plus long avec une encoche de vent sculptée ; le bout de la queue (cerques) est plus fin, en miroir.
+- **Changement de kit :** SA3 *Bourrasque finale* : le vent qu'il attendait, appelé une seule fois et lancé droit devant.
+
+## Modèle (approuvé : tripo_export/aerotom/)
+Décrit d'après les notes d'intégration de l'équipe (commits b57d73d3, 32e6e513 et `tripo_export/aerotom/Lisez_moi.txt`) ; **vérifié sur la vue de face** (2026-11-07) ; les vues de dos et de côté (ailes, outils tenus) ne sont pas encore vérifiées.
+
+| Champ | Sur le modèle |
+|---|---|
+| Silhouette | Libellule humanoïde, jambes rapprochées, en suspension un peu au-dessus du sol (bassin relevé, repos lent) |
+| Marqueurs d'espèce | Quatre ailes (deux paires), animées dans chaque clip ; long abdomen |
+| Organe ou objet emblématique | Une arme tenue (`wind_staff` dans les données ; le nouveau titre, *Lancier des Vents*, parle de lance) |
+| Palette | Ailes livrées en ailes plates peintes au bord cuivré, en version exacte et translucide ; corps vert sauge avec des plaques crème et cuivre et des yeux verts (vue de face) : conforme au brief |
+| Effet signature | Un cercle de vent sous ses pieds : trois arcs qui tournent, éteint au KO |
+| Par rapport au brief | Conforme : deux paires d'ailes, accent cuivre, la suspension au repos |
+
+Nouveau titre : **Lancier des Vents** (avant : *Rôdeur des Vents*). Il va avec la lance du brief ; l'histoire ne change pas.
+
+La forme évoluée emprunte le modèle de base (`model_from` dans les données) ; pas encore de modèle évolué à part.
+
+## Attaques
+Les mécaniques actuelles sont conservées (vérifiées avec les données V6, `_current-kits.md`). Les noms d'attaque déjà donnés par l'équipe en V6 sont gardés ; les noms génériques (« Attaque de base ») reçoivent une proposition. Tout changement de mécanique est marqué **[PROPOSITION]** avec sa raison. Aucun chiffre ne change.
+
+| Emplacement | Actuel (données) | Nom (EN / FR) | Dans l'histoire | Mécanique |
+|---|---|---|---|---|
+| Base | Attaque de base | Spear Jab / Coup de lance | Une poussée courte et exacte | Mêlée, diagonale permise |
+| SA1 | Rafale | Gust Strike / Rafale (conservé) | Une rafale qui touche avant que la cible bouge | Mêlée, diagonale permise |
+| SA2 | Piqué | Interception / Interception | Il vole vers l'endroit où sera la proie, pas où elle est | Portée 1–3, ligne unique cardinale, charge 1 |
+| SA3 (évoluée) | Bourrasque finale | Last Gale / Bourrasque finale (conservé) | Le vent qu'il attendait | Portée 1–3, diagonale permise, Poussée 1 |
+| Passif | Plume légère | Light Wing / Aile légère | Renommé : les libellules n'ont pas de plumes. Sans poids dans les airs | Aucun dégât de collision |
+
+<!-- internal -->
+## Notes de conception (internes, non exportées)
+- **Faits de biologie utilisés (avec source) :**
+  - Les libellules attrapent jusqu'à 95 % des proies qu'elles poursuivent (mesuré chez la libellule bleuissante, *Libellula cyanea*, pas chez *Aeshna* ; écrire « jusqu'à », sans l'attribuer à l'espèce).
+  - Elles chassent par embuscade aérienne avec un camouflage de mouvement, en gardant leur trajectoire alignée sur la cible. L'« interception prédictive » est du lore ; l'article ne confirme pas de mécanisme de prédiction.
+  - Plusieurs espèces migrent en grands groupes (*Pantala flavescens*, *Anax junius*) ; chez les grandes espèces, les larves vivent sous l'eau jusqu'à 5 ans.
+  - Source : Wikipédia (en), *Dragonfly* (consultée le 2026-11-01).
+- **Pistes de synergie (Phase 3) :** avec l'échange et le demi-tour de Noctutom (préparer une attaque de dos) ; Aile légère va avec les équipes de Poussée et de sortie de terrain.
+- **Idées de fragments (Phase 5) :**
+  - Entrée du Tome (L2) : « N'a jamais manqué sa cible. N'est jamais arrivé nulle part, non plus. »
+  - Texte de carte (L2) : « Chaque matin, il se tourne vers le sud. »
+- **Questions ouvertes :** le VENT est la voix de l'automne (les migrations) ; le Long Été n'a pas de vent : le kit d'Aerotom n'a-t-il un effet de vent que dans les régions de la Glace et du Feu ?

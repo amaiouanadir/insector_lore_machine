@@ -1,0 +1,13 @@
+{
+  "extraKnownMarketplaces": {
+    "openart": {
+      "source": {
+        "source": "github",
+        "repo": "OpenArt-AI/skills"
+      }
+    }
+  },
+  "enabledPlugins": {
+    "openart@openart": true
+  }
+}

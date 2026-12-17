@@ -1,0 +1,5 @@
+- [tripo_export is the source of truth](tripo-export-source-of-truth.md) — a model is DONE in the design docs only if its views are in nadir/tripo_export/<name>/ (moved from root 2026-11-15)
+- [EN sheets frozen](en-sheets-frozen.md) — since 2026-11-22 only FR insect sheets are updated; EN resync later
+- [Team docs hide the method](team-docs-no-method.md) — no agents/personas/models/scripts in team documents; decisions and choices only; no byline
+- [Bump doc version only after sent](doc-version-after-sent.md) — keep one unsent version and merge into it; never v+1 or drop content before the user says envoyé
+- [Varied skill names](varied-skill-names.md) — one kit = several facets (element, biology, personality, lore); mechanic follows the name

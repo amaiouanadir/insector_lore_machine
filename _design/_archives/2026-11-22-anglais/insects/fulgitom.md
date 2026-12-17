@@ -1,0 +1,62 @@
+# Fulgitom
+_LIGHTNING · Assassin · The Stokers · Summer · Real species: desert locust, solitary phase (*Schistocerca gregaria*) · Model: DONE (nadir/tripo_export/fulgitom/)_
+<!-- model: done -->
+
+> **Verb:** strikes fast, leaps in, strikes through.
+> **Pitch:** the lone locust who refuses to join the swarm.
+
+## Story
+- **Personality (3 words):** aloof, swift, stubborn.
+- **Who they are (≤80 words):** a loner in a loud world. Fulgitom is pale and sandy, quick to vanish, and most at ease at night when the road is quiet.
+  The Stokers lend it work (a quick errand, a clean strike on a raider) and it takes the job and leaves before anyone can thank it.
+  When the great swarms roll past, bright and humming, Fulgitom watches from a stalk of grass and does not join them. Nobody asks why.
+- **Motive:** to stay itself. **Fear:** the crowd, and the pull it feels when others get close.
+- **Relationships:**
+  - **The Storm Lord:** the Prairie's locust swarm-lord, and everything Fulgitom is afraid of becoming. They are the same species.
+  - **Aerotom:** another hunter who never misses; they respect each other from a distance.
+  - **Capacitom:** the Stoker who keeps Fulgitom's tools charged and asks nothing in return.
+  - **Indratom:** the golden beetle who calls the thunder; Fulgitom borrows its storm and keeps its distance.
+
+## Hidden truth (secret: never shown to players directly)
+In a locust, crowding changes the body: touching others tips a solitary into the gregarious, swarming form, with new colours and a new will. In a meadow
+that never thins, with no winter to cull the young, crowding never stops. Every locust of Fulgitom's kin has already turned. Fulgitom is the last solitary in the Prairie,
+and it stays alone on purpose, to keep a self. The Stokers lend it work because its strikes are clean and it is never part of the swarm they fear.
+
+**If the Year turns:** with winter back, the crowd thins. Fulgitom is a lone hunter again, by choice and not by fear.
+
+## Model (approved: nadir/tripo_export/fulgitom/)
+Described from the views in `nadir/tripo_export/fulgitom/` (front, back, both sides, pose, wings; checked 2026-11-15).
+
+| Field | On the model |
+|---|---|
+| Emotional promise | Elusive loner; a shadow you hope will notice you |
+| Silhouette | Slim and long-limbed, crouched forward in the pose; a large saddle-shaped collar plate; long curved blades on the forearms; a long tapered abdomen behind |
+| 3 species markers | The saddle plate behind the head (the locust's pronotum); short antennae, purple with gold bands and rounded tips; opaque olive-gold forewings (`ailes.png`), one per side, folded along the back |
+| Emblematic organ or object | The forearm blades: gold crescents with a glowing spark, part of the arms (no separate weapon) |
+| Personality gesture | Idle: crouched and still, antennae sweeping. Small gesture: steps back whenever someone steps closer |
+| Palette | Dominant sand beige / secondary deep purple (joints, head stripe) / accent gold lightning marks and yellow eyes |
+| How the story explains it | Sand colours of the solitary phase, never the swarm's yellow and black; the lightning is the summer storm it borrows |
+| DA decision (Hamza, 2026-11-21, D1) | The **olive cloth sash** with its front flap becomes a **band of chitin** (as in Bombardotom's brief v2), and the **hip pouch** goes: worn objects are against "no clothing or pseudo-clothing" |
+
+## Skills (V8)
+From the game data (`balance/insectors_v1.json`, **final kits of 2026-11-21**): four skills, no mana cost, no passive. Skills 0 and 1 from level 1; skill 2 at level 10 (recharge 1); skill 3 at level 20 (recharge 2, 3 for hard control). **No evolution** since 2026-11-21: the insectom levels up without changing form, and skill 3 comes with the level. Damage at level 1; the "+" tiers (levels 10, 20, 30) raise it. A skill-0 name marked *(name proposed)* is still "Attaque de base" in the data.
+
+| # | Skill (EN / FR) | Unlock · recharge | In the story | Mechanic (data) |
+|---|---|---|---|---|
+| 0 | Crescent Cut / Entaille du croissant *(name proposed)* | Lv 1 | A fast cut of the gold crescent, before anyone sees it | 20 dmg, melee, marks the cells hit |
+| 1 | Lightning Thrust / Estoc fulgurant | Lv 1 | The summer storm's voice, in one straight line | 17 dmg, melee, from behind: Paralysis 1, marks the cells hit |
+| 2 | Lightning Leap / Bond fulgurant | Lv 10 · recharge 1 | The jump, straight at the target | 27 dmg, range 1–3, charge, marks the cells hit |
+| 3 | Piercing Bolt / Éclair traversant | Lv 20 · recharge 2 | The strike goes through and out the other side | 27 dmg, line of 4, range 1, then 20 on the next cells, Lightning Rod 1, bolt 7, marks the cells hit |
+
+<!-- internal -->
+## Design notes (internal, not exported)
+- **Biology facts used (with source):**
+  - Locusts change between a solitary and a gregarious phase depending on crowding; hind-leg contact between crowded hoppers triggers the change. Solitary adults fly at night; gregarious adults fly by day in swarms. Gregarious hoppers turn yellow and black; solitary ones blend with vegetation. Source: Wikipedia, *Desert locust* (fetched 2026-11-01).
+  - Dropped: serotonin as the trigger (not in the source fetched); "catapult jump" mechanism (not verified).
+  - Lightning is not a locust trait: it is the summer storm's voice (roster note).
+- **Kit check vs V6 data:** matches (HP 82, MV 4). Names are the team's; the older "Hind-Leg Leap" proposal is dropped.
+- **Synergy hints (Phase 3):** Momentum with finishing blows; works well after Capacitom's paralysis. A "swarm" card family could punish Fulgitom, as thematic counter-play. **[PROPOSAL]**, not in the kit.
+- **Fragment ideas (Phase 5):**
+  - Tome entry (L1): "Does not travel with the others. Says they are 'too loud'."
+  - Card flavor (L2): "Hold still. They hum when they pass."
+- **Open questions:** does Fulgitom appear in the Storm Lord fight as an optional ally (story beat)? Blade or no blade, to decide with the art team.

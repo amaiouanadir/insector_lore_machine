@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "deny": [
+      "Read(./.godot/**)",
+      "Read(./.arena-backups/**)",
+      "Read(./assets/**)",
+      "Read(./NatureForgeStylizedMeadowFarmKit/**)",
+      "Read(./TripoModels/**)",
+      "Read(./EmacEArtCoolWater/**)",
+      "Read(./graphify-out/cache/**)",
+      "Read(./**/*.glb)",
+      "Read(./**/*.fbx)",
+      "Read(./**/*.png)",
+      "Read(./**/*.jpg)",
+      "Read(./**/*.wav)",
+      "Read(./**/*.ogg)",
+      "Read(./**/*.docx)"
+    ]
+  }
+}
