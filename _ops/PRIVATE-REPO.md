@@ -10,7 +10,7 @@ Le dépôt de l'équipe les ignore via `.git/info/exclude`.
 
 ## Sur un autre ordinateur
 1. `git clone git@github.com:Jouraki/insector.git <dossier>`
-2. `git clone --bare <url-du-dépôt-privé> <dossier>-private.git`
+2. `git clone --bare git@github.com:amaiouanadir/insector_lore_machine.git <dossier>-private.git`
 3. `git --git-dir=<dossier>-private.git --work-tree=<dossier> checkout -f`
    puis `... config status.showUntrackedFiles no`
 4. Ajouter à `<dossier>/.git/info/exclude` :

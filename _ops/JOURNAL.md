@@ -2,7 +2,7 @@
 
 Newest first. `Date Time | Who (model) | What | Link`
 
-- 2026-12-17 | Operator (Opus) | Private repo: bare git D:/Repos/insector-private.git tracks only _design, _ops, CLAUDE.md, .claude (memory moved to .claude/memory, junction from the Claude projects folder; old copy kept as memory.bak). First commit 3bff1c1 (628 files). GitHub push pending (gh CLI not installed) | _ops/PRIVATE-REPO.md
+- 2026-12-17 | Operator (Opus) | Private repo: bare git D:/Repos/insector-private.git tracks only _design, _ops, CLAUDE.md, .claude (memory moved to .claude/memory, junction from the Claude projects folder; old copy kept as memory.bak). First commit 3bff1c1 (628 files). Pushed to github.com:amaiouanadir/insector_lore_machine (main) | _ops/PRIVATE-REPO.md
 - 2026-12-13 | Operator (Opus) | git pull: fetched and fast-forwarded analysis to origin/main 040dcfe0 (536 commits, no conflict; removed untracked tests/test_dispersion.gd.uid, identical to main's). Team reworked Geotom, Bombardotom, Cindertom kits (2026-12-11) and the HUD V2 | git log b1686604..040dcfe0
 - 2026-11-29 | Operator (Opus) | Removed skills v0.1 from _pour-equipe/ (identical copy kept in competences/archives/) | _design/exports/_pour-equipe/
 - 2026-11-29 | Operator (Opus) | Skills v0.2 final touches (Capacitom #1 story line, marks phrase, Frimatom engine cost, level-30 damage spread in À décider); PDF 32 p copied to _pour-equipe/, ready to send (archive on 'envoyé') | _design/exports/_pour-equipe/
